@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>元素之恋 - Chemical Elements Visual Novel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 主界面 - 元素图鉴 -->
+    <div id="main-menu" class="screen active">
+        <div class="background-overlay"></div>
+        <div class="game-header">
+            <h1 class="game-title">⚗️ 元素之恋 ⚗️</h1>
+            <p class="game-subtitle">Chemical Elements Visual Novel</p>
+            <div class="user-progress">
+                <div class="progress-item">
+                    <span class="label">收集进度</span>
+                    <span class="value">12/118</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 10%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="periodic-table-container">
+            <h2 class="section-title">我的元素图鉴</h2>
+            <div class="periodic-table">
+                <!-- 第1周期 -->
+                <div class="element unlocked" style="grid-column: 1; grid-row: 1;" data-element="H" onclick="selectElement('H')">
+                    <div class="element-number">1</div>
+                    <div class="element-symbol">H</div>
+                    <div class="element-name">氢</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder unlocked-avatar">👦</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 18; grid-row: 1;">
+                    <div class="element-number">2</div>
+                    <div class="element-symbol">He</div>
+                    <div class="element-name">氦</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+
+                <!-- 第2周期 -->
+                <div class="element locked" style="grid-column: 1; grid-row: 2;">
+                    <div class="element-number">3</div>
+                    <div class="element-symbol">Li</div>
+                    <div class="element-name">锂</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 2; grid-row: 2;">
+                    <div class="element-number">4</div>
+                    <div class="element-symbol">Be</div>
+                    <div class="element-name">铍</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 13; grid-row: 2;">
+                    <div class="element-number">5</div>
+                    <div class="element-symbol">B</div>
+                    <div class="element-name">硼</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element unlocked" style="grid-column: 14; grid-row: 2;" data-element="C" onclick="selectElement('C')">
+                    <div class="element-number">6</div>
+                    <div class="element-symbol">C</div>
+                    <div class="element-name">碳</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder unlocked-avatar">👩</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 15; grid-row: 2;">
+                    <div class="element-number">7</div>
+                    <div class="element-symbol">N</div>
+                    <div class="element-name">氮</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element unlocked" style="grid-column: 16; grid-row: 2;" data-element="O" onclick="selectElement('O')">
+                    <div class="element-number">8</div>
+                    <div class="element-symbol">O</div>
+                    <div class="element-name">氧</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder unlocked-avatar">👩</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 17; grid-row: 2;">
+                    <div class="element-number">9</div>
+                    <div class="element-symbol">F</div>
+                    <div class="element-name">氟</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 18; grid-row: 2;">
+                    <div class="element-number">10</div>
+                    <div class="element-symbol">Ne</div>
+                    <div class="element-name">氖</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+
+                <!-- 第3周期 -->
+                <div class="element unlocked" style="grid-column: 1; grid-row: 3;" data-element="Na" onclick="selectElement('Na')">
+                    <div class="element-number">11</div>
+                    <div class="element-symbol">Na</div>
+                    <div class="element-name">钠</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder unlocked-avatar">🧑</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 2; grid-row: 3;">
+                    <div class="element-number">12</div>
+                    <div class="element-symbol">Mg</div>
+                    <div class="element-name">镁</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 13; grid-row: 3;">
+                    <div class="element-number">13</div>
+                    <div class="element-symbol">Al</div>
+                    <div class="element-name">铝</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 14; grid-row: 3;">
+                    <div class="element-number">14</div>
+                    <div class="element-symbol">Si</div>
+                    <div class="element-name">硅</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 15; grid-row: 3;">
+                    <div class="element-number">15</div>
+                    <div class="element-symbol">P</div>
+                    <div class="element-name">磷</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 16; grid-row: 3;">
+                    <div class="element-number">16</div>
+                    <div class="element-symbol">S</div>
+                    <div class="element-name">硫</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 17; grid-row: 3;">
+                    <div class="element-number">17</div>
+                    <div class="element-symbol">Cl</div>
+                    <div class="element-name">氯</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+                <div class="element locked" style="grid-column: 18; grid-row: 3;">
+                    <div class="element-number">18</div>
+                    <div class="element-symbol">Ar</div>
+                    <div class="element-name">氩</div>
+                    <div class="element-avatar">
+                        <div class="avatar-placeholder">?</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hint-text">💡 点击已解锁的元素开始TA的故事</div>
+        </div>
+
+        <div class="menu-buttons">
+            <button class="menu-btn" onclick="showScreen('game-screen')">
+                <span class="btn-icon">📖</span>
+                继续故事
+            </button>
+            <button class="menu-btn" onclick="showScreen('element-detail')">
+                <span class="btn-icon">📊</span>
+                元素图鉴
+            </button>
+            <button class="menu-btn" onclick="showScreen('achievement-screen')">
+                <span class="btn-icon">🏆</span>
+                成就系统
+            </button>
+            <button class="menu-btn" onclick="showScreen('settings-screen')">
+                <span class="btn-icon">⚙️</span>
+                设置
+            </button>
+        </div>
+    </div>
+
+    <!-- 元素详情界面 -->
+    <div id="element-detail" class="screen">
+        <div class="detail-container">
+            <button class="back-btn" onclick="showScreen('main-menu')">← 返回图鉴</button>
+            
+            <div class="element-profile">
+                <div class="profile-left">
+                    <div class="character-card">
+                        <div class="character-image">
+                            <div class="placeholder-image">
+                                <div class="image-text">AI生成角色立绘<br/>🎨</div>
+                            </div>
+                        </div>
+                        <div class="character-name">钠 · Sodium</div>
+                        <div class="character-title">活泼的火焰使者</div>
+                        <div class="affection-level">
+                            <span>好感度</span>
+                            <div class="affection-bar">
+                                <div class="affection-fill" style="width: 65%">
+                                    <span>❤️❤️❤️🤍🤍</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-right">
+                    <div class="info-section">
+                        <h3>基本信息</h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">元素符号</span>
+                                <span class="info-value">Na</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">原子序数</span>
+                                <span class="info-value">11</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">原子量</span>
+                                <span class="info-value">22.99</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">元素分类</span>
+                                <span class="info-value">碱金属</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">外观</span>
+                                <span class="info-value">银白色金属</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">发现年份</span>
+                                <span class="info-value">1807年</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-section">
+                        <h3>性格档案</h3>
+                        <div class="personality-tags">
+                            <span class="tag">活泼</span>
+                            <span class="tag">冲动</span>
+                            <span class="tag">热情</span>
+                            <span class="tag">易燃易爆炸</span>
+                            <span class="tag">傲娇</span>
+                        </div>
+                        <p class="character-description">
+                            一个充满活力但有些鲁莽的元素。虽然外表看起来银光闪闪很酷，但实际上非常怕水，一碰到水就会产生剧烈反应，
+                            甚至引发火焰。TA总是穿着有些烧焦的白大褂，身边时不时冒出小火花。虽然脾气火爆，但内心其实很温柔，
+                            只是不太会控制自己的"化学反应"。
+                        </p>
+                    </div>
+
+                    <div class="info-section">
+                        <h3>化学特性</h3>
+                        <ul class="property-list">
+                            <li>🔥 <strong>超强活性：</strong>在空气中会迅速氧化，必须保存在煤油中</li>
+                            <li>💧 <strong>遇水反应：</strong>与水发生剧烈反应，生成氢氧化钠和氢气，同时放热</li>
+                            <li>🪶 <strong>密度小：</strong>比水还轻，会浮在水面上</li>
+                            <li>⚡ <strong>导电性：</strong>优秀的导电导热材料</li>
+                        </ul>
+                    </div>
+
+                    <div class="story-progress">
+                        <h3>故事进度</h3>
+                        <div class="chapter-list">
+                            <div class="chapter-item completed">
+                                <span class="chapter-icon">✓</span>
+                                <span class="chapter-name">第一章：初次相遇</span>
+                            </div>
+                            <div class="chapter-item completed">
+                                <span class="chapter-icon">✓</span>
+                                <span class="chapter-name">第二章：水的危机</span>
+                            </div>
+                            <div class="chapter-item current">
+                                <span class="chapter-icon">▶</span>
+                                <span class="chapter-name">第三章：火焰之约</span>
+                            </div>
+                            <div class="chapter-item locked">
+                                <span class="chapter-icon">🔒</span>
+                                <span class="chapter-name">第四章：氯的告白</span>
+                            </div>
+                            <div class="chapter-item locked">
+                                <span class="chapter-icon">🔒</span>
+                                <span class="chapter-name">终章：盐的结晶</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="primary-btn" onclick="showScreen('game-screen')">
+                        开始故事 →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 游戏对话界面 -->
+    <div id="game-screen" class="screen">
+        <div class="game-container">
+            <!-- 角色立绘区域 -->
+            <div class="character-display">
+                <div class="character-stand">
+                    <div class="stand-placeholder">
+                        <div class="stand-text">钠的立绘<br/>🎨<br/>(AI生成)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 对话框 -->
+            <div class="dialogue-box">
+                <div class="speaker-name">钠 (Na)</div>
+                <div class="dialogue-text">
+                    <p id="dialogue-content">
+                        "喂！不要再拿水靠近我了！上次你不小心洒了一杯水在我身上，差点把实验室炸掉！
+                        虽然...虽然我知道你是关心我，想帮我降温，但是...我真的很怕水啊！"
+                    </p>
+                </div>
+                <div class="dialogue-continue">▼ 点击继续</div>
+            </div>
+
+            <!-- 选项框 -->
+            <div class="choices-container">
+                <div class="choice-box" onclick="makeChoice(1)">
+                    <div class="choice-text">🤝 "对不起，我会更小心的..."</div>
+                    <div class="choice-hint">[友好] 好感度 +5</div>
+                </div>
+                <div class="choice-box" onclick="makeChoice(2)">
+                    <div class="choice-text">😏 "那你最喜欢和谁在一起呢？"</div>
+                    <div class="choice-hint">[好奇] 解锁知识点：钠的化合反应</div>
+                </div>
+                <div class="choice-box" onclick="makeChoice(3)">
+                    <div class="choice-text">🧪 "我可以给你找个保护性的环境..."</div>
+                    <div class="choice-hint">[科学] 解锁知识点：钠的保存方法</div>
+                </div>
+            </div>
+
+            <!-- 游戏界面UI -->
+            <div class="game-ui">
+                <button class="ui-btn" onclick="showScreen('main-menu')">📋 菜单</button>
+                <button class="ui-btn">💾 存档</button>
+                <button class="ui-btn">⏩ 快进</button>
+                <button class="ui-btn">📜 回顾</button>
+            </div>
+
+            <!-- 知识点提示 -->
+            <div class="knowledge-popup">
+                <div class="popup-header">
+                    <span>💡 化学知识</span>
+                    <button class="close-popup">×</button>
+                </div>
+                <div class="popup-content">
+                    <h4>钠与水的反应</h4>
+                    <p>化学方程式：<code>2Na + 2H₂O → 2NaOH + H₂↑</code></p>
+                    <p>这个反应会放出大量热量，产生的氢气可能被点燃，因此钠必须保存在煤油等隔绝空气和水分的液体中。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 成就系统界面 -->
+    <div id="achievement-screen" class="screen">
+        <div class="detail-container">
+            <button class="back-btn" onclick="showScreen('main-menu')">← 返回主菜单</button>
+            
+            <div class="achievement-container">
+                <h2 class="section-title">🏆 成就系统</h2>
+                
+                <div class="achievement-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">已解锁成就</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">45</div>
+                        <div class="stat-label">总成就数</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">27%</div>
+                        <div class="stat-label">完成度</div>
+                    </div>
+                </div>
+
+                <div class="achievement-categories">
+                    <button class="category-btn active">全部</button>
+                    <button class="category-btn">收集类</button>
+                    <button class="category-btn">剧情类</button>
+                    <button class="category-btn">知识类</button>
+                    <button class="category-btn">隐藏成就</button>
+                </div>
+
+                <div class="achievement-grid">
+                    <!-- 已解锁成就 -->
+                    <div class="achievement-card unlocked">
+                        <div class="achievement-icon">🔬</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">初次邂逅</div>
+                            <div class="achievement-description">解锁第一个元素</div>
+                            <div class="achievement-reward">奖励: 100金币</div>
+                        </div>
+                        <div class="achievement-date">2025-11-10</div>
+                    </div>
+
+                    <div class="achievement-card unlocked">
+                        <div class="achievement-icon">💧</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">水火不容</div>
+                            <div class="achievement-description">见证钠与水的剧烈反应</div>
+                            <div class="achievement-reward">奖励: 特殊CG</div>
+                        </div>
+                        <div class="achievement-date">2025-11-10</div>
+                    </div>
+
+                    <div class="achievement-card unlocked">
+                        <div class="achievement-icon">📚</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">化学学徒</div>
+                            <div class="achievement-description">完成10个知识点学习</div>
+                            <div class="achievement-reward">奖励: 称号"学徒"</div>
+                        </div>
+                        <div class="achievement-date">2025-11-09</div>
+                    </div>
+
+                    <div class="achievement-card unlocked">
+                        <div class="achievement-icon">❤️</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">真心朋友</div>
+                            <div class="achievement-description">与任意元素好感度达到50</div>
+                            <div class="achievement-reward">奖励: 200金币</div>
+                        </div>
+                        <div class="achievement-date">2025-11-08</div>
+                    </div>
+
+                    <div class="achievement-card unlocked">
+                        <div class="achievement-icon">⚡</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">活泼家族</div>
+                            <div class="achievement-description">收集全部碱金属元素</div>
+                            <div class="achievement-reward">奖励: 家族徽章</div>
+                        </div>
+                        <div class="achievement-date">2025-11-07</div>
+                    </div>
+
+                    <!-- 未解锁成就 -->
+                    <div class="achievement-card locked">
+                        <div class="achievement-icon">🔒</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">周期收集家</div>
+                            <div class="achievement-description">收集一个完整周期的所有元素</div>
+                            <div class="achievement-reward">奖励: ???</div>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card locked">
+                        <div class="achievement-icon">🔒</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">化学大师</div>
+                            <div class="achievement-description">完成50个知识点学习</div>
+                            <div class="achievement-reward">奖励: ???</div>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card locked">
+                        <div class="achievement-icon">🔒</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">真爱永恒</div>
+                            <div class="achievement-description">与任意元素好感度达到100</div>
+                            <div class="achievement-reward">奖励: ???</div>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card locked">
+                        <div class="achievement-icon">🔒</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">化合之美</div>
+                            <div class="achievement-description">完成10个元素组合剧情</div>
+                            <div class="achievement-reward">奖励: ???</div>
+                        </div>
+                    </div>
+
+                    <div class="achievement-card locked hidden">
+                        <div class="achievement-icon">❓</div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">???</div>
+                            <div class="achievement-description">隐藏成就 - 自己探索吧</div>
+                            <div class="achievement-reward">奖励: ???</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 设置界面 -->
+    <div id="settings-screen" class="screen">
+        <div class="detail-container">
+            <button class="back-btn" onclick="showScreen('main-menu')">← 返回主菜单</button>
+            
+            <div class="settings-container">
+                <h2 class="section-title">⚙️ 游戏设置</h2>
+
+                <!-- 音效设置 -->
+                <div class="settings-section">
+                    <h3>🔊 音效设置</h3>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>主音量</span>
+                            <span class="setting-value">80%</span>
+                        </div>
+                        <input type="range" class="slider" min="0" max="100" value="80" 
+                               oninput="updateVolume('master', this.value)">
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>背景音乐</span>
+                            <span class="setting-value">70%</span>
+                        </div>
+                        <input type="range" class="slider" min="0" max="100" value="70"
+                               oninput="updateVolume('bgm', this.value)">
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>音效</span>
+                            <span class="setting-value">90%</span>
+                        </div>
+                        <input type="range" class="slider" min="0" max="100" value="90"
+                               oninput="updateVolume('sfx', this.value)">
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>语音</span>
+                            <span class="setting-value">85%</span>
+                        </div>
+                        <input type="range" class="slider" min="0" max="100" value="85"
+                               oninput="updateVolume('voice', this.value)">
+                    </div>
+                </div>
+
+                <!-- 显示设置 -->
+                <div class="settings-section">
+                    <h3>🖥️ 显示设置</h3>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>文字速度</span>
+                            <span class="setting-value">中速</span>
+                        </div>
+                        <select class="setting-select" onchange="updateTextSpeed(this.value)">
+                            <option value="slow">慢速</option>
+                            <option value="medium" selected>中速</option>
+                            <option value="fast">快速</option>
+                            <option value="instant">瞬间显示</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>自动播放速度</span>
+                            <span class="setting-value">5秒</span>
+                        </div>
+                        <input type="range" class="slider" min="2" max="10" value="5"
+                               oninput="updateAutoSpeed(this.value)">
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>全屏模式</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" onchange="toggleFullscreen(this.checked)">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>显示知识点提示</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked onchange="toggleKnowledgeTips(this.checked)">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 游戏玩法 -->
+                <div class="settings-section">
+                    <h3>🎮 游戏玩法</h3>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>跳过已读文本</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked onchange="toggleSkipRead(this.checked)">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>选项分支提示</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked onchange="toggleChoiceHints(this.checked)">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>难度模式</span>
+                        </div>
+                        <select class="setting-select" onchange="updateDifficulty(this.value)">
+                            <option value="easy">简单 - 更多提示</option>
+                            <option value="normal" selected>普通 - 标准体验</option>
+                            <option value="hard">困难 - 学霸模式</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- AI生图设置 -->
+                <div class="settings-section">
+                    <h3>🎨 AI生图设置</h3>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>AI模型选择</span>
+                        </div>
+                        <select class="setting-select" onchange="updateAIModel(this.value)">
+                            <option value="local">本地Stable Diffusion</option>
+                            <option value="leonardo" selected>Leonardo.AI</option>
+                            <option value="midjourney">Midjourney</option>
+                            <option value="custom">自定义API</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>画风偏好</span>
+                        </div>
+                        <select class="setting-select">
+                            <option value="anime" selected>动漫风格</option>
+                            <option value="realistic">写实风格</option>
+                            <option value="chibi">Q版可爱</option>
+                            <option value="artistic">艺术插画</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>图片质量</span>
+                        </div>
+                        <select class="setting-select">
+                            <option value="low">低 (快速生成)</option>
+                            <option value="medium" selected>中 (推荐)</option>
+                            <option value="high">高 (精细画质)</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <div class="setting-label">
+                            <span>缓存生成图片</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 数据管理 -->
+                <div class="settings-section">
+                    <h3>💾 数据管理</h3>
+                    <div class="setting-buttons">
+                        <button class="setting-btn primary" onclick="saveGame()">
+                            <span class="btn-icon">💾</span>
+                            保存游戏
+                        </button>
+                        <button class="setting-btn" onclick="loadGame()">
+                            <span class="btn-icon">📂</span>
+                            加载存档
+                        </button>
+                        <button class="setting-btn" onclick="exportData()">
+                            <span class="btn-icon">📤</span>
+                            导出数据
+                        </button>
+                        <button class="setting-btn danger" onclick="confirmReset()">
+                            <span class="btn-icon">🗑️</span>
+                            重置游戏
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 关于信息 -->
+                <div class="settings-section about-section">
+                    <h3>ℹ️ 关于游戏</h3>
+                    <div class="about-info">
+                        <p><strong>游戏名称：</strong>元素之恋 - Chemical Elements Visual Novel</p>
+                        <p><strong>版本号：</strong>v0.1.0 Alpha</p>
+                        <p><strong>开发者：</strong>你的名字</p>
+                        <p><strong>项目类型：</strong>化学元素拟人化互动学习游戏</p>
+                        <p><strong>技术栈：</strong>HTML5 + CSS3 + JavaScript + AI生图</p>
+                        <p class="about-description">
+                            这是一款将元素周期表拟人化，通过Galgame形式学习化学的创新教育游戏。
+                            每个元素都是一个独特的角色，拥有基于化学性质设计的性格和故事。
+                            在享受游戏乐趣的同时，轻松掌握化学知识！
+                        </p>
+                        <div class="social-links">
+                            <button class="social-btn">📧 反馈建议</button>
+                            <button class="social-btn">⭐ GitHub</button>
+                            <button class="social-btn">📖 使用手册</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
